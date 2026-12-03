@@ -1,5 +1,7 @@
 # reVista
 
+**English** · [简体中文](README.zh-CN.md)
+
 An experimental, public and collaborative hobby restoration project targeting **Windows Vista itself**, not a modern Windows system with a Vista-style skin.
 
 ## Project charter
